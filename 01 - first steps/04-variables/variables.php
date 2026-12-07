@@ -1,7 +1,7 @@
 <?php
 
-echo 'Hello PHP!'; 
-echo 'Hello PHP!'; 
-echo 'Hello PHP!'; 
-echo 'Hello PHP!'; 
-
+$greeting = 'Hello PHP!';
+echo $greeting;
+echo $greeting;
+echo $greeting;
+echo $greeting;
