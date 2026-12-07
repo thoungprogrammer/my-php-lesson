@@ -1,6 +1,6 @@
 <?php
 
-$greeting = 'Hello PHP!';
+$greeting = 'Hello PHP on Mars!';
 echo $greeting;
 echo $greeting;
 echo $greeting;
